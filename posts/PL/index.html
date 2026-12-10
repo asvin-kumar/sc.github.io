@@ -11,158 +11,13 @@
 <link rel="stylesheet" href="/css/poole_hyde.css">
 <!-- style adjustments -->
 <style>
-  @font-face {
-    font-family: "et-book";
-    src: url("/assets/fonts/et-book/et-book-roman-old-style.woff") format("woff");
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
-  }
-  @font-face {
-    font-family: "et-book";
-    src: url("/assets/fonts/et-book/et-book-display-italic.woff") format("woff");
-    font-weight: normal;
-    font-style: italic;
-    font-display: swap;
-  }
-  @font-face {
-    font-family: "et-book";
-    src: url("/assets/fonts/et-book/et-book-semi-bold.woff") format("woff");
-    font-weight: 600;
-    font-style: normal;
-    font-display: swap;
-  }
-  @font-face {
-    font-family: "et-book";
-    src: url("/assets/fonts/et-book/et-book-bold-line-figures.woff") format("woff");
-    font-weight: bold;
-    font-style: normal;
-    font-display: swap;
-  }
-  @font-face {
-    font-family: "Elzevier Caps";
-    src: url("/assets/fonts/elzevier-caps/ElzevierCaps.ttf") format("truetype");
-    font-weight: normal;
-    font-style: normal;
-    font-display: block;
-  }
-  html {font-size: 18px;}
-  html, body {
-    font-family: et-book, Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
-    color: var(--kupka-navy);
-    background-color: var(--kupka-cream);
-  }
-  .sidebar-about h1 {
-    font-family: et-book, Palatino, Georgia, serif;
-    font-weight: normal;
-    font-style: normal;
-    font-size: 3.4rem;
-    letter-spacing: 0.02em;
-    line-height: 0.95;
-    margin-bottom: 0.35rem;
-  }
-  .sidebar-about h1 a.sidebar-about {
-    display: block;
-    color: var(--kupka-navy);
-  }
-  .sidebar-about h1 .name-line {
-    display: block;
-  }
-  .sidebar-about h1 .lettrine {
-    font-family: "Elzevier Caps", et-book, Georgia, serif;
-    font-style: normal;
-    font-weight: normal;
-    font-size: 1.35em;
-    line-height: 0.85;
-    margin-right: 0.02em;
-    color: var(--kupka-crimson);
-  }
-  .sidebar-about p.sidebar-about {
-    font-family: et-book, Palatino, Georgia, serif;
-    font-variant: small-caps;
-    letter-spacing: 0.18em;
-    font-size: 0.95rem;
-    margin-top: 0.4rem;
-  }
-  .sidebar-about p.sidebar-about .ornament {
-    font-style: normal;
-    font-variant: normal;
-    letter-spacing: 0;
-    margin-right: 0.15em;
-    user-select: none;
-  }
-  .sidebar-nav-item {
-    font-family: et-book, Palatino, Georgia, serif;
-    font-variant: small-caps;
-    font-weight: bold;
-    letter-spacing: 0.12em;
-    font-size: 1.05rem;
-  }
-  .sidebar-art {
-    text-align: right;
-    margin: 1.5rem 0 0.75rem;
-  }
-  .sidebar-art img,
-  .page-art img {
-    width: min(9.36rem, 100%);
-    height: auto;
-    display: block;
-    border-radius: 12px;
-  }
-  .sidebar-art img {
-    margin-left: auto;
-  }
-  .page-art {
-    display: none;
-    text-align: center;
-    margin: 1.75rem 0 0.5rem;
-  }
-  .page-art img {
-    margin-left: auto;
-    margin-right: auto;
-  }
-  @media (min-width: 768px) {
-    .sidebar-sticky {
-      display: flex;
-      flex-direction: column;
-      min-height: calc(100vh - 6rem);
-    }
-    .sidebar-art {
-      margin-top: auto;
-      margin-bottom: 0.5rem;
-      text-align: right;
-    }
-    .page-art { display: none !important; }
-  }
-  @media (max-width: 768px) {
-    .sidebar-art { display: none; }
-    .page-art { display: block; }
-  }
-  .franklin-content {
-    position: relative;
-    padding-left: 8%;
-    padding-right: 5%;
-    line-height: 1.5em;
-  }
-  .franklin-content h1,
-  .franklin-content h2,
-  .franklin-content h3 {
-    font-family: et-book, Palatino, Georgia, serif;
-    font-weight: 600;
-    letter-spacing: 0.01em;
-    color: var(--kupka-navy);
-  }
-  .franklin-content h1 {
-    font-style: italic;
-    font-weight: normal;
-    font-size: 2.1rem;
-  }
+  html {font-size: 17px;}
+  .franklin-content {position: relative; padding-left: 8%; padding-right: 5%; line-height: 1.35em;}
   @media (min-width: 940px) {
     .franklin-content {width: 100%; margin-left: auto; margin-right: auto;}
   }
   @media (max-width: 768px) {
     .franklin-content {padding-left: 6%; padding-right: 6%;}
-    .sidebar-about h1 {font-size: 2.8rem;}
   }
 </style>
 <link rel="icon" href="/assets/lichen.png">
@@ -175,8 +30,9 @@
   <div class="container sidebar-sticky">
 
     <div class="sidebar-about">
-      <h1><a class="sidebar-about" href="/"><span class="name-line"><span class="lettrine">S</span>imon</span> <span class="name-line">Coste</span></a></h1>
-      <p class="sidebar-about"><span class="ornament" aria-hidden="true">❧</span> Mathematics</p>
+
+      <h1><a class="sidebar-about" href="/">Simon Coste</a></h1>
+      <p class="sidebar-about">Mathematics</p>
     </div>
 
     <nav class="sidebar-nav">
@@ -187,12 +43,8 @@
       <a class="sidebar-nav-item " href="/talk/">Talks</a>
     </nav>
 
-    <div class="sidebar-art" aria-hidden="true">
-      <img src="/assets/le-bateleur.webp" alt="Le Bateleur" width="150" height="288">
-    </div>
-
     <div class="sidebar-foot">
-      <p>&copy; Simon Coste, modified: December 03, 2026. <br> Built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language. </a></p>
+      <p>&copy; Simon Coste, modified: December 10, 2026. <br> Built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl</a> and the <a href="https://julialang.org">Julia programming language. </a></p>
     </div>
 
 
@@ -270,7 +122,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 </li>
 </ul>
 <p>These examples show that PL functions form a really wider class than &#40;strongly&#41; convex functions. On the other hand, they need not have a unique minimizer, which is the case for strongly convex functions. Indeed, <span class="eqref">(<a href="#pl">1</a>)</span> implies that any critical point &#40;<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">∇</mi><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\nabla f (x) = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∇</span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.64444em;vertical-align:0em;"></span><span class="mord">0</span></span></span></span>&#41; has <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi>inf</mi><mo>⁡</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">f(x) = \inf f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="mop">in<span style="margin-right:0.07778em;">f</span></span><span class="mspace" style="margin-right:0.16666666666666666em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span>. In other words, local minima are not unique at all, but they are all global, see &#40;b&#41; in the Figure below<sup id="fnref:b"><a href="#fndef:b" class="fnref">[2]</a></sup>. </p>
-<p><img src="/posts/img/PL.webp" alt="" /></p>
+<p><img src="/posts/img/PL.png" alt="" /></p>
 <p>Consequently, optimization algorithms will not find minimizers of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span> but they will search for the minimum value of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span> instead.  Just as for strongly convex functions, there is a general convergence result for vanilla Gradient Descent, but I&#39;ll only present the corresponding result for SGD. That is, we are now in the minimization of a function <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span> assuming the shape</p>
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>m</mi></munderover><msub><mi>f</mi><mi>i</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex"> f(x) = \frac{1}{n}\sum_{i=1}^m f_i(x)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:2.929066em;vertical-align:-1.277669em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.32144em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.16666666666666666em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6513970000000002em;"><span style="top:-1.872331em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.050005em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3000050000000005em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">m</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.277669em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.16666666666666666em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:-0.10764em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span></span></span></span></span>
 <p>where the <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>i</mi></msub><mo>:</mo><msup><mi mathvariant="double-struck">R</mi><mi>d</mi></msup><mo>→</mo><mi mathvariant="double-struck">R</mi></mrow><annotation encoding="application/x-tex">f_i : \mathbb{R}^d \to \mathbb{R}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8888799999999999em;vertical-align:-0.19444em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:-0.10764em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.849108em;vertical-align:0em;"></span><span class="mord"><span class="mord"><span class="mord mathbb">R</span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.849108em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">d</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.68889em;vertical-align:0em;"></span><span class="mord"><span class="mord mathbb">R</span></span></span></span></span> are PL functions. The SGD is given by the updates</p>
