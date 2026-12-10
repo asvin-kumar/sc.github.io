@@ -14,10 +14,9 @@ This is a list of wonderful papers in machine learning, reflecting my own tastes
 - [Shape fluctuation and random matrices](https://arxiv.org/pdf/math/9903134), Kurt Johansson's breakthrough on the links between tasep and rmt. 
 - [the sqrt(2+sqrt(2)) honeycomb constant](https://www.unige.ch/~smirnov/papers/saw-j.pdf) by Duminil-Copin and Smirnov
 - [Cutoff on all Ramanujan graphs](https://arxiv.org/pdf/1507.04725), a beautiful piece of spectral theory and combinatorics. 
-- [Eigenvalues and expanders](https://link.springer.com/article/10.1007/bf02579166) by Nogan Alon 
+- [Eigenvalues and expanders](https://link.springer.com/article/10.1007/bf02579166) by Alon
 - [Overlaps for the Ginibre ensemble](https://arxiv.org/abs/1801.01219), Bourgade and Dubach
 - [The spectral algorithm for finding a sqrt(n) clique](https://www.math.tau.ac.il/~nogaa/PDFS/clique3.pdf), a classical gem by Alon, Krivelevich and Sudakov
-- [Small ball probabilities for Wiener processes](https://arxiv.org/pdf/math/0402220) by Dereich and Lifshits, so elegant and useful. The constant $K$ is still unknown!
 
 ## Numerical Maths
 
@@ -36,6 +35,7 @@ This is a list of wonderful papers in machine learning, reflecting my own tastes
 - [The BBP transition](https://arxiv.org/abs/math/0403022) by Baik, Ben Arous, and Péché (2004). Probably the most important paper in random matrix theory. 
 - [On spectral clustering](https://proceedings.neurips.cc/paper/2001/file/801272ee79cfde7fa5960571fee36b9b-Paper.pdf) by Ng, Jordan and Weiss (2001).
 - [Hyvärinen's Score Matching paper](https://www.jmlr.org/papers/volume6/hyvarinen05a/hyvarinen05a.pdf) in 2005. 
+- [Exact Matrix Completion via Convex Optimization](https://dl.acm.org/doi/pdf/10.1145/2184319.2184343) by Candes and Recht (2009). Matrix completion via optimization.
 - [Matrix completion from a few entries](https://arxiv.org/pdf/0901.3150.pdf) by Keshavan, Montanari and Oh (2009). Matrix completion from SVD tresholding is (was ?) the go-to method for sparse matrix completion. 
 - [Adaptive mixtures of experts](https://www.cs.toronto.edu/~hinton/absps/jjnh91.pdf) by Jacobs et al. Introduces the famous MoE method that was popularized recently by Mistral. 
 - [Emergence of scaling in random networks](https://arxiv.org/pdf/cond-mat/9910332), the original paper by Barabasi and Albert (1999)
